@@ -1,67 +1,83 @@
-<!DOCTYPE html> <!--Tells the browser that this is HTML document 5-->
-<html> <!--HTML document ka root Element(Head + Body) also a Parent-->
+<!DOCTYPE html><!--Tells the browser that this is HTML document 5--  ! is called emmit>
+ <!--HTML document ka root Element(Head + Body) also a Parent called meta data(which is already existing)-->
 
-<header> <!-- stores info about Page-->
+<!-- Attributes are used to add more information to the tag -->
+<html>
+
+<head> <!-- stores info about Page-->
     <title>Zaid | Personal Portfolio</title> <!--Browser tab ka Title set karta ha -->
-</header>
+    <link rel="stylesheet" href="style.css"> <!-- It is linking of HTML with style.css-->
+</head>
 
 <body>
 
-    <h1>Hello, I am Muhammad Zaid </h1> <!-- Main Heading-->
-    <p>I am a CS student at UET Lahore who is interested in programming and technology.</p>
+    <!--Navigation Bar-->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="flaws.html">Flaws</a>
+        <a href="interests.html">Interests</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <header>
+        <div class="intro"> <!-- It is a container used to group multiple HTML elements together-->
+            <h1>Hello, I'm Muhammad Zaid</h1>
+            <h2>Computer Science Student at UET Lahore</h2>
+            <p>Interested in programming, technology and problem-solving.</p>
+        </div>
+
+        <!-- Class is an attribute that gives name to HTML Element  -->
+        <div class="profile">
+            <img src="images/zaid's photo.jpeg" alt="My profile photo">
+        </div>
+    </header>
+
+    <main>
 
 
-    <h2>Welcome to My Personal Portfolio! </h2> <!--Sub Heading-->
-    <img src="images/zaid's photo.jpeg" alt="My profile photo" width="104" height=" 142">
-    <!--<hr> stand for Horizonatal line-->
-    <hr>
+        <h2>
+            Contact With Me
+        </h2>
 
-    <h2>
-        About Me
-    </h2>
+        <!-- Absolute link that goes to another webpage e.g global link -->
+        <a href="https://www.linkedin.com/in/muhammad-zaid-butt"><button>LinkedIn</button></a>
+        <br>
+        <a href="https://github.com/zaidbuttuet"><button>GitHub</button></a>
+        <br>
+        <a href="https://www.instagram.com/zaidbutt_2008"><button>Instagram</button></a>
+        <br>
+        <a href="https://www.facebook.com/profile.php?id=61563946637252"><button>Facebook</button></a>
 
-    <p>
-        I am passionate about technology and enjoy exploring how things work. I believe in continuous learning and
-        improving my skills. My goal is to become a skilled computer scientist and contribute to the world of
-        technology.
-    </p>
-
-    <h2>
-        Contact With Me
-    </h2>
-    <a href="https://www.linkedin.com/in/muhammad-zaid-butt">LinkedIn</a>
-    <br>
-    <a href="https://github.com/zaidbuttuet">GitHub</a>
-    <br>
-    <a href="https://www.instagram.com/zaidbutt_2008">Instagram</a>
-    <br>
-    <a href="https://www.facebook.com/profile.php?id=61563946637252">Facebook</a>
+        <!-- 
+        <h2>My Interests</h2>
+        <!-- <ul> stand for unsorted list-->
+        <!-- <li> first item of list-->
+        <!-- creates a horizontal line to separate content-->
+        <!-- <ul>
+            <li>Programming</li>
+            <li>Exploring New Technologies</li>
+            <li>Learning About Computer Science</li>
+            <li>Student Consultantancy</li>
+            <li>Problem Solving</li>
+        </ul> -->
 
 
-    <h2>My Interests</h2>
-    <!-- <ul> stand for unsorted list-->
-    <!-- <li> first item of list-->
-    <!-- creates a horizontal line to separate content-->
-    <ul>
-        <li>Programming</li>
-        <li>Exploring New Technologies</li>
-        <li>Learning About Computer Science</li>
-        <li>Student Consultantancy</li>
-        <li>Problem Solving</li>
-    </ul>
 
-    <hr>
-
-    <a href="education.html">Education & Skills</a> <!-- Added a link to a second page-->
+        <!-- Relative Link that goes into one folder e.g into your server -->
+        <a href="education.html"><button>Education & Skills</button></a> <!-- Added a link to a second page-->
+        <hr>
+    </main>
 
     <footer>
         <p>Thank you for visiting my portfolio!</p>
         <p>© 2026 Muhammad Zaid. All Rights Reserved.</p>
     </footer>
 </body>
-
-
-
-
 
 </html>
