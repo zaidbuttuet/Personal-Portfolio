@@ -12,7 +12,7 @@
 <body>
 
     <!--Navigation Bar-->
-    <nav>
+    <nav class="navbar">
         <a href="index.html">Home</a>
         <a href="about.html">About Me</a>
         <a href="education.html">Education</a>
@@ -25,8 +25,8 @@
         <a href="contact.html">Contact</a>
     </nav>
 
-    <header>
-        <div class="intro"> <!-- It is a container used to group multiple HTML elements together-->
+    <header class="home-header">
+        <div class="home-text"> <!-- It is a container used to group multiple HTML elements together-->
             <h1>Hello, I'm Muhammad Zaid</h1>
             <h2>Computer Science Student at UET Lahore</h2>
             <p>Interested in programming, technology and problem-solving.</p>
@@ -39,39 +39,41 @@
     </header>
 
     <main>
+        <section class="home-about">
+            <h2>A Little About Me</h2>
+
+            <p>
+                I'm a Computer Science student at UET Lahore,
+                interested in programming, technology, and problem-solving.
+                I'm continuously learning new skills and building projects
+                to improve my knowledge.
+            </p>
+
+            <a href="about.html">
+                <button>More About Me</button>
+            </a>
+        </section>
 
 
-        <h2>
-            Contact With Me
-        </h2>
+        <section class="featured-projects">
+            <h2>Featured Projects</h2>
 
-        <!-- Absolute link that goes to another webpage e.g global link -->
-        <a href="https://www.linkedin.com/in/muhammad-zaid-butt"><button>LinkedIn</button></a>
-        <br>
-        <a href="https://github.com/zaidbuttuet"><button>GitHub</button></a>
-        <br>
-        <a href="https://www.instagram.com/zaidbutt_2008"><button>Instagram</button></a>
-        <br>
-        <a href="https://www.facebook.com/profile.php?id=61563946637252"><button>Facebook</button></a>
+            <div>
+                <h3>UET LMS</h3>
+                <p>A console-based Learning Management System developed using C++.</p>
+            </div>
 
-        <!-- 
-        <h2>My Interests</h2>
-        <!-- <ul> stand for unsorted list-->
-        <!-- <li> first item of list-->
-        <!-- creates a horizontal line to separate content-->
-        <!-- <ul>
-            <li>Programming</li>
-            <li>Exploring New Technologies</li>
-            <li>Learning About Computer Science</li>
-            <li>Student Consultantancy</li>
-            <li>Problem Solving</li>
-        </ul> -->
+            <div>
+                <h3>Personal Portfolio</h3>
+                <p>A multi-page website created using HTML and CSS.</p>
+            </div>
+
+            <a href="projects.html">
+                <button>View All Projects</button>
+            </a>
+        </section>
 
 
-
-        <!-- Relative Link that goes into one folder e.g into your server -->
-        <a href="education.html"><button>Education & Skills</button></a> <!-- Added a link to a second page-->
-        <hr>
     </main>
 
     <footer>

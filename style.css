@@ -18,42 +18,111 @@ selector{
     property : Value
 } */
 
-header img {
-    width: 120px;
-}
-
-.profile img {
-    border: 4px solid #1B3B63;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    width: 220px;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-header h2 {
-    text-align: center;
-}
-
+/* .home-header is a first page header */
 header {
-    background-color: #E8EEF5;
+    background-color: #DCE6F5;
     color: #17365D;
     text-align: center;
     padding: 10px;
 }
 
-.home-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 60px;
-    gap: 30px;
+.home-header:hover {
+    background-color: #C9D9EF;
+    transition: 0.3s;
 }
 
+.home-header {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 40px;
+    width: 85%;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: #E8EEF5;
+    border-radius: 18px;
+}
+
+.home-text {
+    text-align: left;
+    max-width: 550px;
+}
+
+.home-text h1 {
+    text-align: left;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.home-text h2 {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    font-weight: 500;
+    color: #2874A6;
+}
+
+.home-text p {
+    font-size: 17px;
+}
+
+.profile img {
+    width: 230px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.home-about,
+.featured-projects {
+    width: 85%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #E8EEF5;
+    border-radius: 15px;
+}
+
+.home-about p,
+.featured-projects p {
+    line-height: 1.7;
+}
+
+/* .about-header is for second page About */
 .about-header {
     text-align: center;
     padding: 30px;
 }
+
+.about-header:hover {
+    background-color: #C9D9EF;
+    transition: 0.3s;
+    }
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background-color: #17365D;
+    padding: 15px 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #DCE6F5;
+    color: #17365D;
+}
+
 
 /* For page 4 My skills */
 
@@ -65,6 +134,10 @@ header {
 }
 
 .skill-card {
+
+    border: 2px solid #D1DCEB;
+    box-shadow: 0 4px 10px rgba(23, 54, 93, 0.10);
+    transition: 0.3s;
     width: 30%;
     padding: 20px;
     margin: 5px;
@@ -77,6 +150,11 @@ header {
     width: 120px;
     height: 120px;
     object-fit: contain;
+}
+
+.skill-card:hover {
+    background-color: #dceaff;
+    border-radius: 20px;
 }
 
 h1 {
@@ -148,6 +226,9 @@ footer p {
 /* Flaws Page */
 
 .flaw-card {
+    border: 2px solid #D1DCEB;
+    box-shadow: 0 4px 10px rgba(23, 54, 93, 0.10);
+    transition: 0.3s;
     width: 300px;
     padding: 20px;
     margin: 15px;
@@ -181,6 +262,12 @@ footer p {
     gap: 20px;
 }
 
+.flaw-card:hover {
+    border-color: #17365D;
+    background-color: #E8EEF5;
+    box-shadow: 0 6px 14px rgba(23, 54, 93, 0.18);
+}
+
 /* My Interests Page */
 
 .interests-container {
@@ -210,4 +297,160 @@ footer p {
 
 .interest-card p {
     color: #333333;
+}
+
+/* For hover */
+.interest-card:hover {
+    border-radius: 20px;
+    background-color: #dceaff;
+}
+
+/* My Gallery Page */
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.gallery-item {
+    width: 28%;
+    padding: 15px;
+    background-color: #f0f5ff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery-item h3 {
+    color: #17365D;
+    margin-top: 12px;
+}
+
+.gallery-item:hover {
+    background-color: #dce6f5;
+    border-radius: 18px;
+}
+
+
+/* Projects Page */
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 25px;
+}
+
+.project-item {
+    width: 42%;
+    padding: 20px;
+    background-color: #f0f5ff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.project-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.project-item h3 {
+    color: #17365D;
+    margin-top: 12px;
+}
+
+.project-item:hover {
+    background-color: #dce6f5;
+    border-radius: 18px;
+}
+
+
+.project-item {
+    width: 42%;
+    padding: 25px;
+    background-color: #f0f5ff;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.project-item h3 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    color: #17365D;
+}
+
+.project-item p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #444444;
+    margin: 12px 0;
+}
+
+.project-item h4 {
+    font-size: 17px;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    color: #17365D;
+}
+
+
+/* Education Table */
+
+.education-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+.education-table th {
+    background-color: #17365D;
+    color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+.education-table td {
+    padding: 15px;
+    border: 1px solid #cccccc;
+    color: #444444;
+}
+
+.education-table tr:nth-child(even) {
+    background-color: #E8EEF5;
+}
+
+.education-table tr:hover {
+    background-color: #dce6f5;
+}
+
+.learning-journey {
+    width: 90%;
+    margin: 25px auto;
+    padding: 15px 25px;
+    background-color: #E8EEF5;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.learning-journey h2 {
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+.learning-journey ul {
+    line-height: 1.5;
 }
