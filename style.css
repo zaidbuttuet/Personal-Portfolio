@@ -29,7 +29,11 @@ header {
 .home-header:hover {
     background-color: #C9D9EF;
     transition: 0.3s;
+
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
 }
+
 
 .home-header {
     display: flex;
@@ -41,6 +45,10 @@ header {
     padding: 40px;
     background-color: #E8EEF5;
     border-radius: 18px;
+    border: 1px solid #D5E0EF;
+    border-left: 5px solid #4776B8;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
 }
 
 .home-text {
@@ -79,6 +87,18 @@ header {
     padding: 25px;
     background-color: #E8EEF5;
     border-radius: 15px;
+    border: 1px solid #D5E0EF;
+    border-left: 5px solid #4776B8;
+    border-radius: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
+}
+
+.home-about:hover,
+.featured-projects:hover {
+    background-color: #C9D9EF;
+    transition: 0.3s;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
 }
 
 .home-about p,
@@ -89,13 +109,96 @@ header {
 /* .about-header is for second page About */
 .about-header {
     text-align: center;
-    padding: 30px;
+    padding: 30px 20px;
+    background-color: #EAF1FA;
+    position: relative;
+    transition: background-color 0.3s ease;
+}
+
+.about-header::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 4px;
+    background-color: #4776B8;
+    margin: 20px auto 0;
+    border-radius: 5px;
 }
 
 .about-header:hover {
     background-color: #C9D9EF;
+}
+
+/* Profile Section */
+.aboutMe-profile {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 40px;
+    margin: 30px;
+    background-color: #FFFFFF;
+    border-left: 6px solid #4776B8;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Profile Image */
+.aboutMe-profile img {
+    width: 220px;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    border: 3px solid #1B365D;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.aboutMe-profile:hover {
+    background-color: #C9D9EF;
     transition: 0.3s;
-    }
+}
+
+.about-introduction h2 {
+    color: #172B4D;
+    font-size: 32px;
+}
+
+.about-introduction h3 {
+    color: #4776B8;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+/* Same for other Sections */
+.aboutMe-background,
+.aboutMe-journey,
+.aboutMe-goals,
+.aboutMe-philosophy {
+    background-color: #FFFFFF;
+    padding: 25px;
+    margin: 20px 30px;
+    border-top: 4px solid #4776B8;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+/* Other portions Hover effect */
+.aboutMe-background:hover,
+.aboutMe-journey:hover,
+.aboutMe-goals:hover,
+.aboutMe-philosophy:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.aboutMe-background h2,
+.aboutMe-journey h2,
+.aboutMe-goals h2,
+.aboutMe-philosophy h2 {
+    color: #172B4D;
+    margin-bottom: 12px;
+}
 
 /* Navigation Bar */
 .navbar {
@@ -121,6 +224,7 @@ header {
 .navbar a:hover {
     background-color: #DCE6F5;
     color: #17365D;
+    transform: translateY(-6px);
 }
 
 
@@ -152,9 +256,13 @@ header {
     object-fit: contain;
 }
 
+/* Transition timer btati ha or transform position change karti ha -8 mtlb bahr ki traf */
 .skill-card:hover {
     background-color: #dceaff;
     border-radius: 20px;
+    transition: 0.3s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.484);
 }
 
 h1 {
@@ -195,8 +303,16 @@ button {
     border-radius: 4px;
 }
 
+button:hover {
+    transition: 0.3s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.484);
+}
+
+
+
 body {
-    background-color: #F4F6F8;
+    background-color: #F5F8FC;
 }
 
 footer {
@@ -235,6 +351,9 @@ footer p {
     background-color: #f0f5ff;
     border-radius: 12px;
     text-align: center;
+    border-top: 4px solid #4776B8;
+    border-radius: 15px;
+    transition: 0.3s ease;
 }
 
 /* For page 5 My Flaws */
@@ -266,6 +385,9 @@ footer p {
     border-color: #17365D;
     background-color: #E8EEF5;
     box-shadow: 0 6px 14px rgba(23, 54, 93, 0.18);
+    transition: 0.3s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.484);
 }
 
 /* My Interests Page */
@@ -284,6 +406,10 @@ footer p {
     background-color: #f0f5ff;
     border-radius: 12px;
     text-align: center;
+    border: 2px solid #D5E0EF;
+    border-top: 5px solid #4776B8;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
 }
 
 .interest-card img {
@@ -303,6 +429,9 @@ footer p {
 .interest-card:hover {
     border-radius: 20px;
     background-color: #dceaff;
+    transition: 0.3s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.484);
 }
 
 /* My Gallery Page */
@@ -338,6 +467,9 @@ footer p {
 .gallery-item:hover {
     background-color: #dce6f5;
     border-radius: 18px;
+    transition: 0.5s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
 }
 
 
@@ -349,6 +481,7 @@ footer p {
     justify-content: center;
     gap: 25px;
     padding: 25px;
+    border-radius: 20px;
 }
 
 .project-item {
@@ -366,23 +499,12 @@ footer p {
     border-radius: 10px;
 }
 
-.project-item h3 {
-    color: #17365D;
-    margin-top: 12px;
-}
-
 .project-item:hover {
     background-color: #dce6f5;
     border-radius: 18px;
-}
-
-
-.project-item {
-    width: 42%;
-    padding: 25px;
-    background-color: #f0f5ff;
-    border-radius: 12px;
-    text-align: center;
+    transition: 0.4s ease;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
 }
 
 .project-item h3 {
@@ -444,6 +566,7 @@ footer p {
     background-color: #E8EEF5;
     border-radius: 12px;
     box-sizing: border-box;
+    transition: 0.4s ease;
 }
 
 .learning-journey h2 {
@@ -453,4 +576,233 @@ footer p {
 
 .learning-journey ul {
     line-height: 1.5;
+}
+
+.learning-journey:hover {
+    background-color: #dce6f5;
+    border-radius: 20px;
+    transform: translateY(-8px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Hobbies Page Header */
+.hobbies-header {
+    text-align: center;
+    padding: 35px;
+    background-color: #DFE8F7;
+    color: #1B365D;
+}
+
+/* Hobbies Container */
+.hobbies-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 35px 60px;
+}
+
+/* Individual Hobby Cards */
+.hobby-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    text-align: center;
+    border: 2px solid #D5E0EF;
+    border-top: 4px solid #4776B8;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+/* Hobby Card Hover Effect */
+.hobby-card:hover {
+    transform: translateY(-5px);
+    background-color: #EDF3FC;
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Hobby Images */
+.image-card {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+    border: 2px solid #1B365D;
+    border-radius: 12px;
+}
+
+/* Hobby Titles */
+.hobby-card h2 {
+    color: #1B365D;
+    margin: 18px 0 12px;
+    text-align: center;
+}
+
+/* Hobby Description */
+.hobby-card p {
+    color: #444444;
+    line-height: 1.7;
+}
+
+/* Responsive Layout */
+@media (max-width: 700px) {
+    .hobbies-container {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+}
+
+/* Contact Page Header */
+.Get-In-Touch {
+    text-align: center;
+    padding: 35px 20px;
+    background-color: #EAF1FA;
+    color: #172B4D;
+}
+
+.Get-In-Touch h1 {
+    font-size: 32px;
+}
+
+.Get-In-Touch p {
+    color: #526174;
+    margin-top: 10px;
+}
+
+/* Main Contact Layout */
+main {
+    padding: 30px;
+}
+
+.Contact-Info,
+.links {
+    display: inline-block;
+    vertical-align: top;
+    width: 44%;
+    margin: 2%;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 2px solid #D5E0EF;
+    border-top: 4px solid #4776B8;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: 0.3s ease;
+}
+
+.Contact-Info:hover,
+.links:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.Contact-Info h2,
+.links h2,
+.Contact-Form h2 {
+    color: #172B4D;
+    margin-bottom: 20px;
+}
+
+.Contact-Info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.Contact-Info li {
+    margin-bottom: 18px;
+}
+
+.Contact-Info h3 {
+    color: #4776B8;
+    margin-bottom: 5px;
+}
+
+.links a {
+    display: inline-block;
+    text-decoration: none;
+    color: #315D91;
+    font-weight: 600;
+    margin: 8px 0;
+    transition: 0.3s ease;
+}
+
+.links a:hover {
+    color: #172B4D;
+    transform: translateX(5px);
+}
+
+.Contact-Form {
+    width: 92%;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 2px solid #D5E0EF;
+    border-top: 4px solid #4776B8;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.form-container label {
+    display: block;
+    color: #172B4D;
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.form-container input:not([type="submit"]),
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+    border-color: #4776B8;
+    box-shadow: 0 0 5px rgba(71, 118, 184, 0.25);
+}
+
+.form-container textarea {
+    resize: vertical;
+}
+
+.form-container input[type="submit"] {
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #315D91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.form-container input[type="submit"]:hover {
+    background-color: #172B4D;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+
+    .Contact-Info,
+    .links {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .Contact-Form {
+        width: 100%;
+        padding: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
 }

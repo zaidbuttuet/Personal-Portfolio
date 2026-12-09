@@ -1,43 +1,119 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel ="stylesheet" href ="style.css">
+    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal portfolio | Contact with us </title>
+    <title>Personal Portfolio | Contact</title>
 </head>
+
 <body>
-    
-        <h2>
-            Contact With Me
-        </h2>
 
-        <!-- Absolute link that goes to another webpage e.g global link -->
-        <a href="https://www.linkedin.com/in/muhammad-zaid-butt"><button>LinkedIn</button></a>
-        <br>
-        <a href="https://github.com/zaidbuttuet"><button>GitHub</button></a>
-        <br>
-        <a href="https://www.instagram.com/zaidbutt_2008"><button>Instagram</button></a>
-        <br>
-        <a href="https://www.facebook.com/profile.php?id=61563946637252"><button>Facebook</button></a>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="flaws.html">Flaws</a>
+        <a href="interests.html">Interests</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
-        <!-- 
-        <h2>My Interests</h2>
-        <!-- <ul> stand for unsorted list-->
-        <!-- <li> first item of list-->
-        <!-- creates a horizontal line to separate content-->
-        <!-- <ul>
-            <li>Programming</li>
-            <li>Exploring New Technologies</li>
-            <li>Learning About Computer Science</li>
-            <li>Student Consultantancy</li>
-            <li>Problem Solving</li>
-        </ul> -->
+    <!-- Page Header -->
+    <header class="Get-In-Touch">
+        <h1>Get In Touch</h1>
+        <p>Have a question or want to connect? Feel free to reach out!</p>
+    </header>
 
+    <main>
 
+        <!-- Section 1: Contact Information -->
+        <section class="Contact-Info">
+            <h2>Contact Information</h2>
 
-        <!-- Relative Link that goes into one folder e.g into your server -->
-        <a href="education.html"><button>Education & Skills</button></a> <!-- Added a link to a second page-->
-        <hr>
+            <ul>
+                <li>
+                    <h3>Email</h3>
+                    <p>zaidbutt.uet@gmail.com</p>
+                </li>
+
+                <li>
+                    <h3>Location</h3>
+                    <p>Wazirabad / Lahore, Pakistan</p>
+                </li>
+
+                <li>
+                    <h3>University</h3>
+                    <p>UET Lahore</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Section 2: Social Media Links -->
+        <section class="links">
+            <h2>Social Media Links</h2>
+
+            <a href="https://www.linkedin.com/in/muhammad-zaid-butt" target="_blank">LinkedIn</a>
+            <br>
+
+            <a href="https://github.com/zaidbuttuet" target="_blank">GitHub</a>
+            <br>
+
+            <a href="https://www.instagram.com/zaidbutt_2008" target="_blank">Instagram</a>
+            <br>
+
+            <a href="https://www.facebook.com/profile.php?id=61563946637252" target="_blank">Facebook</a>
+
+        </section>
+
+        <!-- Section 3: Contact Form -->
+        <section class="Contact-Form">
+            <h2>Contact Form</h2>
+
+            <form class="form-container">
+
+                <label for="name">Full Name:</label>
+                <br>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter Your Name" required>
+                <br>
+
+                <label for="email">Email Address:</label>
+                <br>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter Your Email" required>
+                <br>
+
+                <label for="subject">Subject:</label>
+                <br>
+                <input type="text" id="subject" name="subject"
+                    placeholder="Message Subject" required>
+                <br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message"
+                    placeholder="Write Your Message..." rows="5" required></textarea>
+                <br>
+
+                <input type="submit" value="Send Message">
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Thank you for visiting my portfolio!</p>
+        <p>© 2026 Zaid Butt. All Rights Reserved.</p>
+    </footer>
+
 </body>
 </html>
